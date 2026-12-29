@@ -171,7 +171,7 @@ button:disabled{opacity:.5}
 #msg:empty{display:none}
 #c{width:100%}
 .b2,.b1{display:inline-flex;align-items:center;gap:8px;color:var(--n);text-decoration:none;min-height:44px}.b2.rouge{color:#b00016}
-@media(max-width:480px){.coach header{padding-inline:14px}.coach header span:nth-child(2){font-size:13px!important}.coach header span:has(select){font-size:0!important}.coach header select{margin:0;max-width:138px}.coach header img.marque{height:32px}.coach header{gap:8px}}
+@media(max-width:480px){.coach header{padding-inline:14px}.coach header span:nth-child(2){font-size:13px!important}.coach header span:has(select){font-size:0!important}.coach header select{margin:0;max-width:130px;font-size:14px;padding:4px}.coach header img.marque{height:28px}.coach header{gap:8px}}
 .carte .logo{position:absolute;right:18px;top:18px;width:min(33vw,124px);aspect-ratio:1;border-radius:50%}
 
 /* coach 1.1 */
