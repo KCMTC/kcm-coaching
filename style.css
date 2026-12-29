@@ -140,6 +140,7 @@ textarea{width:100%;min-height:92px;border:2px solid var(--l);border-radius:14px
 /* coach */
 :is(body).coach{display:block;background:#fff;height:auto;min-height:100%}
 .coach header{padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.coach header select{margin-left:10px;min-height:40px;border:2px solid #56625e;border-radius:10px;background:var(--n2);color:#fff;font:600 15px KC,sans-serif;padding:4px 8px}
 .coach header button{color:#fff;font-weight:600;font-size:15px}
 .onglets{display:flex;overflow-x:auto;background:var(--n);padding:0 12px 10px;gap:6px}
 .onglets button{color:#fff;border-radius:12px;padding:8px 16px;font-weight:700;flex:none}
@@ -170,7 +171,7 @@ button:disabled{opacity:.5}
 #msg:empty{display:none}
 #c{width:100%}
 .b2,.b1{display:inline-flex;align-items:center;gap:8px;color:var(--n);text-decoration:none;min-height:44px}.b2.rouge{color:#b00016}
-@media(max-width:480px){.coach header{padding-inline:14px}.coach header span:nth-child(2){font-size:13px!important}}
+@media(max-width:480px){.coach header{padding-inline:14px}.coach header span:nth-child(2){font-size:13px!important}.coach header span:has(select){font-size:0!important}.coach header select{margin:0;max-width:138px}.coach header img.marque{height:32px}.coach header{gap:8px}}
 .carte .logo{position:absolute;right:18px;top:18px;width:min(33vw,124px);aspect-ratio:1;border-radius:50%}
 
 /* coach 1.1 */
